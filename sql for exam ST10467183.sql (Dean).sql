@@ -1,0 +1,1 @@
+select Member_name, Member_surname from members;
